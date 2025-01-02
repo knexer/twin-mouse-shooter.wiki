@@ -4,6 +4,7 @@ I want to do some things a certain way here, as an experiment / to learn from my
   - some polish is needed to figure out if something is fun
   - the bug would have to be worked around, adding tech debt / annoyance
   - releasing something
+  - it's the most efficient way to make the game better, and I need to feel good about it to keep momentum (try to use this sparingly!)
 - Don't procrastinate on cross-cutting structural things for too long. Otherwise adding gameplay makes the structural things harder, which is the same bad feedback loop to get into. Examples of things that bit me previously include:
   - Saving/loading
   - Switching scenes (i.e. multiple app states like a main menu, etc)
