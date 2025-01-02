@@ -1,14 +1,14 @@
 I want to do some things a certain way here, as an experiment / to learn from my past mistakes.
 
-- Avoid polishing the turd: fixing bugs and adding polish can make bigger changes harder, and can be used to procrastinate on the same, which is a bad feedback loop to get into. Polish only when:
+- Don't polish the turd: fixing bugs and polishing features ossifies them in their current state, making bigger changes harder, and can be used to procrastinate on the same bigger changes, which is a bad feedback loop to get into. Polish/bugfix only when:
   - some polish is needed to figure out if something is fun
-  - the bug would have to be worked around, adding tech debt / annoyance
-  - releasing something
-  - it's the most efficient way to make the game better, and I need to feel good about it to keep momentum (try to use this sparingly!)
-- Don't procrastinate on cross-cutting structural things for too long. Otherwise adding gameplay makes the structural things harder, which is the same bad feedback loop to get into. Examples of things that bit me previously include:
+  - the alternative is to work around the issue, and fixing it now is actually simpler
+  - releasing something (e.g. to playtesters) and you don't want all the feedback to be about known issues
+  - you need a momentum on-ramp or to feel better about the game (try to use this sparingly!)
+- Don't procrastinate on cross-cutting structural things for too long. Otherwise adding gameplay and polish makes the structural things harder, which is the same bad feedback loop to get into. Examples of things that bit me previously include:
   - Saving/loading
-  - Switching scenes (i.e. multiple app states like a main menu, etc)
+  - Switching scenes (high level app states like a main menu, multiple levels, etc.)
   - Pausing/resuming
-  - Making things look pretty and sound good (a big enough pile of programmer art get a bit daunting to improve)
-  - Establishing a workflow for designing scenes/composite objects outside of code and importing them; writing code that does vector math is a terrible process for many things
-- Keep track of tiny things in comments at the top of the file, medium things in bugs, big things in wiki
+  - Making things look pretty and sound good (a big enough pile of programmer art gets daunting to tackle)
+  - Establishing a workflow for designing scenes/composite objects outside of code and importing them; doing level design in code is convenient but not a good long term plan
+- Keep track of tiny, short-lived tasks in comments at the top of the file, medium or longer-lived tasks in bugs, big multi-step projects in wiki
