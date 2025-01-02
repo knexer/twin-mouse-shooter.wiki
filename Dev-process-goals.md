@@ -9,5 +9,5 @@ I want to do some things a certain way here, as an experiment / to learn from my
   - Switching scenes (i.e. multiple app states like a main menu, etc)
   - Pausing/resuming
   - Making things look pretty and sound good (a big enough pile of programmer art get a bit daunting to improve)
-  - Designing things outside of code and importing them; placing things using vector math in code is a bad process
+  - Establishing a workflow for designing scenes/composite objects outside of code and importing them; writing code that does vector math is a terrible process for many things
 - Keep track of tiny things in comments at the top of the file, medium things in bugs, big things in wiki
