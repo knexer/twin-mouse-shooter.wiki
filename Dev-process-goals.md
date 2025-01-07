@@ -12,3 +12,4 @@ I want to do some things a certain way here, as an experiment / to learn from my
   - Making things look pretty and sound good (a big enough pile of programmer art gets daunting to tackle)
   - Establishing a workflow for designing scenes/composite objects outside of code and importing them; doing level design in code is convenient but not a good long term plan
 - Keep track of tiny, short-lived tasks in comments at the top of the file, medium or longer-lived tasks in bugs, big multi-step projects in wiki
+- https://www.youtube.com/watch?v=o5K0uqhxgsE
